@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella Vita - Home</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <nav class="bg-white shadow-md fixed w-full z-50">
+    <div class="max-w-6xl mx-auto px-4 flex justify-between items-center h-16">
+      <a href="index.html" class="text-2xl font-bold tracking-wider text-amber-800" style="font-family: 'Playfair Display', serif;">Bella Vita</a>
+      <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+        <a href="index.html" class="text-amber-700 border-b-2 border-amber-700">Home</a>
+        <a href="menu.html" class="text-gray-600 hover:text-amber-700">Menu</a>
+        <a href="reservation.html" class="text-gray-600 hover:text-amber-700">Reservation</a>
+        <a href="gallery.html" class="text-gray-600 hover:text-amber-700">Gallery</a>
+        <a href="about.html" class="text-gray-600 hover:text-amber-700">About</a>
+        <a href="contact.html" class="text-gray-600 hover:text-amber-700">Contact</a>
+      </div>
+      <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t text-sm uppercase tracking-wider">
+      <a href="index.html" class="block px-4 py-3 text-amber-700 font-medium">Home</a>
+      <a href="menu.html" class="block px-4 py-3 text-gray-600">Menu</a>
+      <a href="reservation.html" class="block px-4 py-3 text-gray-600">Reservation</a>
+      <a href="gallery.html" class="block px-4 py-3 text-gray-600">Gallery</a>
+      <a href="about.html" class="block px-4 py-3 text-gray-600">About</a>
+      <a href="contact.html" class="block px-4 py-3 text-gray-600">Contact</a>
+    </div>
+  </nav>
+
+  <section class="h-screen flex flex-col justify-center items-center text-center px-4 relative overflow-hidden bg-gradient-to-br from-amber-50 via-white to-amber-100">
+    <div class="absolute inset-0 opacity-5" style="background-image: radial-gradient(circle at 25% 25%, #d97706 1px, transparent 1px), radial-gradient(circle at 75% 75%, #d97706 1px, transparent 1px); background-size: 60px 60px;"></div>
+    <div class="relative">
+      <div class="w-16 h-16 bg-amber-700 rounded-full flex items-center justify-center text-white text-2xl font-bold mx-auto mb-6">BV</div>
+      <h1 class="text-6xl md:text-7xl font-bold text-amber-900 mb-4">Bella Vita</h1>
+      <p class="text-lg md:text-xl text-gray-500 italic mb-10">Where every meal tells a story</p>
+      <div class="flex gap-4 justify-center">
+        <a href="reservation.html" class="bg-amber-700 hover:bg-amber-800 text-white px-8 py-3 rounded-full text-sm uppercase tracking-wider transition shadow-lg shadow-amber-200">Reserve a Table</a>
+        <a href="menu.html" class="border-2 border-amber-700 text-amber-700 hover:bg-amber-50 px-8 py-3 rounded-full text-sm uppercase tracking-wider transition">View Menu</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-24 px-4">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-4xl font-bold text-gray-900 mb-4">Welcome to Bella Vita</h2>
+      <div class="w-12 h-0.5 bg-amber-700 mx-auto mb-6"></div>
+      <p class="text-gray-500 leading-relaxed text-lg">
+        We bring authentic Italian flavors to your table. From handmade pasta to wood-fired pizza,
+        every dish is made with love and the finest ingredients.
+      </p>
+    </div>
+  </section>
+
+  <section class="py-20 px-4 bg-gray-50">
+    <div class="max-w-5xl mx-auto">
+      <h2 class="text-3xl font-bold text-center text-gray-900 mb-14">Why dine with us?</h2>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div class="bg-white rounded-2xl p-8 shadow-md text-center">
+          <div class="w-14 h-14 bg-amber-100 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">🍝</div>
+          <h3 class="font-bold text-lg mb-2">Authentic Recipes</h3>
+          <p class="text-gray-500 text-sm">Traditional Italian dishes made from scratch using family recipes</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-md text-center">
+          <div class="w-14 h-14 bg-amber-100 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">🍷</div>
+          <h3 class="font-bold text-lg mb-2">Fine Wines</h3>
+          <p class="text-gray-500 text-sm">Expertly curated selection from the finest Italian vineyards</p>
+        </div>
+        <div class="bg-white rounded-2xl p-8 shadow-md text-center">
+          <div class="w-14 h-14 bg-amber-100 rounded-full flex items-center justify-center text-2xl mx-auto mb-4">✨</div>
+          <h3 class="font-bold text-lg mb-2">Cozy Ambiance</h3>
+          <p class="text-gray-500 text-sm">An intimate setting designed for unforgettable evenings</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="relative py-20 px-4 text-center text-white bg-amber-800">
+    <div class="absolute inset-0 bg-amber-900/20"></div>
+    <div class="relative">
+      <h2 class="text-3xl font-bold mb-3">Book Your Table</h2>
+      <p class="mb-6 text-amber-100">Experience the taste of Italy tonight.</p>
+      <a href="reservation.html" class="inline-block bg-white text-amber-800 px-8 py-3 rounded-full font-medium hover:bg-amber-50 transition shadow-lg">Make a Reservation</a>
+    </div>
+  </section>
+
+  <section class="py-16 px-4 bg-white">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-gray-900 mb-4">How to Book</h2>
+      <div class="w-12 h-0.5 bg-amber-700 mx-auto mb-10"></div>
+      <div class="grid md:grid-cols-3 gap-8">
+        <div>
+          <div class="text-3xl font-bold text-amber-700 mb-2">1</div>
+          <h3 class="font-semibold mb-1">Choose a Date</h3>
+          <p class="text-gray-500 text-sm">Pick your preferred date and time</p>
+        </div>
+        <div>
+          <div class="text-3xl font-bold text-amber-700 mb-2">2</div>
+          <h3 class="font-semibold mb-1">Tell Us Your Details</h3>
+          <p class="text-gray-500 text-sm">Fill in your name, email and guests</p>
+        </div>
+        <div>
+          <div class="text-3xl font-bold text-amber-700 mb-2">3</div>
+          <h3 class="font-semibold mb-1">We Confirm</h3>
+          <p class="text-gray-500 text-sm">We will confirm your reservation shortly</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-400 py-12 px-4">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8 text-sm">
+      <div>
+        <h4 class="text-white font-bold text-lg mb-2" style="font-family: 'Playfair Display', serif;">Bella Vita</h4>
+        <p class="leading-relaxed">Authentic Italian dining since 2020. Every dish tells a story.</p>
+      </div>
+      <div>
+        <h4 class="text-white uppercase tracking-wider text-sm mb-3">Hours</h4>
+        <p>Mon–Thu: 11:00 – 22:00</p>
+        <p>Fri–Sat: 11:00 – 23:00</p>
+        <p>Sun: 12:00 – 21:00</p>
+      </div>
+      <div>
+        <h4 class="text-white uppercase tracking-wider text-sm mb-3">Contact</h4>
+        <p>123 Main Street, New York, NY</p>
+        <p>+1 (555) 123-4567</p>
+        <p>info@bellavita.com</p>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 mt-8 pt-8 text-center text-xs">
+      &copy; 2026 Bella Vita. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').onclick = () => document.getElementById('mobile-menu').classList.toggle('hidden');
+  </script>
+</body>
+</html>

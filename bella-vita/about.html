@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella Vita - About</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <nav class="bg-white shadow-md fixed w-full z-50">
+    <div class="max-w-6xl mx-auto px-4 flex justify-between items-center h-16">
+      <a href="index.html" class="text-2xl font-bold tracking-wider text-amber-800" style="font-family: 'Playfair Display', serif;">Bella Vita</a>
+      <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+        <a href="index.html" class="text-gray-600 hover:text-amber-700">Home</a>
+        <a href="menu.html" class="text-gray-600 hover:text-amber-700">Menu</a>
+        <a href="reservation.html" class="text-gray-600 hover:text-amber-700">Reservation</a>
+        <a href="gallery.html" class="text-gray-600 hover:text-amber-700">Gallery</a>
+        <a href="about.html" class="text-amber-700 border-b-2 border-amber-700">About</a>
+        <a href="contact.html" class="text-gray-600 hover:text-amber-700">Contact</a>
+      </div>
+      <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t text-sm uppercase tracking-wider">
+      <a href="index.html" class="block px-4 py-3 text-gray-600">Home</a>
+      <a href="menu.html" class="block px-4 py-3 text-gray-600">Menu</a>
+      <a href="reservation.html" class="block px-4 py-3 text-gray-600">Reservation</a>
+      <a href="gallery.html" class="block px-4 py-3 text-gray-600">Gallery</a>
+      <a href="about.html" class="block px-4 py-3 text-amber-700 font-medium">About</a>
+      <a href="contact.html" class="block px-4 py-3 text-gray-600">Contact</a>
+    </div>
+  </nav>
+
+  <section class="pt-24 pb-14 text-center px-4 bg-gradient-to-b from-amber-50 to-white">
+    <h1 class="text-5xl font-bold text-amber-900 pt-6">About Us</h1>
+    <div class="w-12 h-0.5 bg-amber-700 mx-auto mt-4 mb-4"></div>
+    <p class="text-gray-500 italic">Our story and passion for Italian cuisine</p>
+  </section>
+
+  <section class="max-w-4xl mx-auto py-14 px-4">
+    <div class="grid md:grid-cols-2 gap-10 items-center">
+      <div>
+        <div class="w-20 h-20 bg-amber-700 rounded-full flex items-center justify-center text-white text-3xl font-bold mx-auto md:mx-0 mb-6">BV</div>
+        <h2 class="text-3xl font-bold text-gray-900 mb-4">Our Story</h2>
+        <div class="w-12 h-0.5 bg-amber-700 mb-4"></div>
+        <p class="text-gray-600 leading-relaxed mb-4">
+          Bella Vita was born from a dream to bring authentic Italian dining to our community. 
+          Inspired by the trattorias of Rome and the coastal kitchens of Amalfi, 
+          we celebrate Italy's rich culinary heritage.
+        </p>
+        <p class="text-gray-600 leading-relaxed">
+          Every dish is made from scratch using time-honored recipes and locally sourced ingredients. 
+          Since 2020, we have welcomed guests from near and far, creating a space where food and 
+          family come together.
+        </p>
+      </div>
+      <div class="bg-gradient-to-br from-amber-100 to-amber-200 rounded-2xl h-80 flex items-center justify-center shadow-inner">
+        <div class="w-28 h-28 bg-amber-700 rounded-full flex items-center justify-center text-white text-5xl font-bold">BV</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 px-4 bg-gray-50">
+    <div class="max-w-4xl mx-auto text-center">
+      <h2 class="text-3xl font-bold text-gray-900 mb-3">Our Chef</h2>
+      <div class="w-12 h-0.5 bg-amber-700 mx-auto mb-6"></div>
+      <div class="grid md:grid-cols-2 gap-8 items-center">
+        <div class="rounded-2xl h-64 shadow-inner order-last md:order-first bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1577219491135-ce391730fb2c?w=600&h=400&fit=crop');"></div>
+        <div class="text-left">
+          <p class="text-gray-600 leading-relaxed mb-4">
+            Chef Marco Rossi brings over 20 years of experience from kitchens in Milan, Florence, 
+            and New York. A graduate of the Culinary Institute of Florence, his philosophy is simple: 
+            let the ingredients speak for themselves.
+          </p>
+          <p class="text-gray-600 leading-relaxed italic">
+            "Cooking is about creating memories. Every plate is a piece of my heritage."
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="py-14 px-4 text-center">
+    <div class="max-w-4xl mx-auto">
+      <h2 class="text-3xl font-bold text-gray-900 mb-3">Our Values</h2>
+      <div class="w-12 h-0.5 bg-amber-700 mx-auto mb-10"></div>
+      <div class="grid md:grid-cols-3 gap-6">
+        <div class="bg-white rounded-xl p-6 shadow-md border border-gray-100">
+          <div class="text-3xl mb-3">🌿</div>
+          <h3 class="font-bold mb-2">Fresh Ingredients</h3>
+          <p class="text-gray-500 text-sm">Only the finest local and imported ingredients</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-md border border-gray-100">
+          <div class="text-3xl mb-3">🤝</div>
+          <h3 class="font-bold mb-2">Warm Hospitality</h3>
+          <p class="text-gray-500 text-sm">Every guest is treated like family</p>
+        </div>
+        <div class="bg-white rounded-xl p-6 shadow-md border border-gray-100">
+          <div class="text-3xl mb-3">❤️</div>
+          <h3 class="font-bold mb-2">Made with Passion</h3>
+          <p class="text-gray-500 text-sm">Every dish crafted with love and care</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-400 py-12 px-4">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8 text-sm">
+      <div>
+        <h4 class="text-white font-bold text-lg mb-2" style="font-family: 'Playfair Display', serif;">Bella Vita</h4>
+        <p class="leading-relaxed">Authentic Italian dining since 2020. Every dish tells a story.</p>
+      </div>
+      <div>
+        <h4 class="text-white uppercase tracking-wider text-sm mb-3">Hours</h4>
+        <p>Mon–Thu: 11:00 – 22:00</p>
+        <p>Fri–Sat: 11:00 – 23:00</p>
+        <p>Sun: 12:00 – 21:00</p>
+      </div>
+      <div>
+        <h4 class="text-white uppercase tracking-wider text-sm mb-3">Contact</h4>
+        <p>123 Main Street, New York, NY</p>
+        <p>+1 (555) 123-4567</p>
+        <p>info@bellavita.com</p>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 mt-8 pt-8 text-center text-xs">
+      &copy; 2026 Bella Vita. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').onclick = () => document.getElementById('mobile-menu').classList.toggle('hidden');
+  </script>
+</body>
+</html>

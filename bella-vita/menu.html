@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella Vita - Menu</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <nav class="bg-white shadow-md fixed w-full z-50">
+    <div class="max-w-6xl mx-auto px-4 flex justify-between items-center h-16">
+      <a href="index.html" class="text-2xl font-bold tracking-wider text-amber-800" style="font-family: 'Playfair Display', serif;">Bella Vita</a>
+      <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+        <a href="index.html" class="text-gray-600 hover:text-amber-700">Home</a>
+        <a href="menu.html" class="text-amber-700 border-b-2 border-amber-700">Menu</a>
+        <a href="reservation.html" class="text-gray-600 hover:text-amber-700">Reservation</a>
+        <a href="gallery.html" class="text-gray-600 hover:text-amber-700">Gallery</a>
+        <a href="about.html" class="text-gray-600 hover:text-amber-700">About</a>
+        <a href="contact.html" class="text-gray-600 hover:text-amber-700">Contact</a>
+      </div>
+      <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t text-sm uppercase tracking-wider">
+      <a href="index.html" class="block px-4 py-3 text-gray-600">Home</a>
+      <a href="menu.html" class="block px-4 py-3 text-amber-700 font-medium">Menu</a>
+      <a href="reservation.html" class="block px-4 py-3 text-gray-600">Reservation</a>
+      <a href="gallery.html" class="block px-4 py-3 text-gray-600">Gallery</a>
+      <a href="about.html" class="block px-4 py-3 text-gray-600">About</a>
+      <a href="contact.html" class="block px-4 py-3 text-gray-600">Contact</a>
+    </div>
+  </nav>
+
+  <section class="pt-24 pb-14 text-center px-4 bg-gradient-to-b from-amber-50 to-white">
+    <h1 class="text-5xl font-bold text-amber-900 pt-6">Our Menu</h1>
+    <div class="w-12 h-0.5 bg-amber-700 mx-auto mt-4 mb-4"></div>
+    <p class="text-gray-500 italic">Authentic Italian flavors for every palate</p>
+  </section>
+
+  <section class="max-w-3xl mx-auto py-14 px-4 space-y-14">
+
+    <div>
+      <h2 class="text-2xl font-bold text-gray-900 border-b border-amber-200 pb-3 mb-6">Starters</h2>
+      <div class="space-y-5">
+        <div class="flex justify-between items-start pb-4 border-b border-gray-100">
+          <div><span class="font-semibold text-gray-900">Bruschetta</span><p class="text-sm text-gray-500 mt-0.5">Tomato, basil, garlic on toast</p></div>
+          <span class="text-amber-700 font-semibold">$10</span>
+        </div>
+        <div class="flex justify-between items-start">
+          <div><span class="font-semibold text-gray-900">Caprese Salad</span><p class="text-sm text-gray-500 mt-0.5">Mozzarella, tomato, basil</p></div>
+          <span class="text-amber-700 font-semibold">$11</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="text-2xl font-bold text-gray-900 border-b border-amber-200 pb-3 mb-6">Pasta</h2>
+      <div class="space-y-5">
+        <div class="flex justify-between items-start pb-4 border-b border-gray-100">
+          <div><span class="font-semibold text-gray-900">Spaghetti Carbonara</span><p class="text-sm text-gray-500 mt-0.5">Egg, cheese, guanciale</p></div>
+          <span class="text-amber-700 font-semibold">$16</span>
+        </div>
+        <div class="flex justify-between items-start">
+          <div><span class="font-semibold text-gray-900">Lasagna</span><p class="text-sm text-gray-500 mt-0.5">Ragù, béchamel, parmesan</p></div>
+          <span class="text-amber-700 font-semibold">$18</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="text-2xl font-bold text-gray-900 border-b border-amber-200 pb-3 mb-6">Pizza</h2>
+      <div class="space-y-5">
+        <div class="flex justify-between items-start pb-4 border-b border-gray-100">
+          <div><span class="font-semibold text-gray-900">Margherita</span><p class="text-sm text-gray-500 mt-0.5">Tomato, mozzarella, basil</p></div>
+          <span class="text-amber-700 font-semibold">$14</span>
+        </div>
+        <div class="flex justify-between items-start">
+          <div><span class="font-semibold text-gray-900">Diavola</span><p class="text-sm text-gray-500 mt-0.5">Spicy salami, mozzarella</p></div>
+          <span class="text-amber-700 font-semibold">$16</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="text-2xl font-bold text-gray-900 border-b border-amber-200 pb-3 mb-6">Desserts</h2>
+      <div class="space-y-5">
+        <div class="flex justify-between items-start pb-4 border-b border-gray-100">
+          <div><span class="font-semibold text-gray-900">Tiramisu</span><p class="text-sm text-gray-500 mt-0.5">Espresso, mascarpone, cocoa</p></div>
+          <span class="text-amber-700 font-semibold">$10</span>
+        </div>
+        <div class="flex justify-between items-start">
+          <div><span class="font-semibold text-gray-900">Panna Cotta</span><p class="text-sm text-gray-500 mt-0.5">Strawberry and fresh berries</p></div>
+          <span class="text-amber-700 font-semibold">$9</span>
+        </div>
+      </div>
+    </div>
+
+    <div>
+      <h2 class="text-2xl font-bold text-gray-900 border-b border-amber-200 pb-3 mb-6">Drinks</h2>
+      <div class="space-y-5">
+        <div class="flex justify-between items-start pb-4 border-b border-gray-100">
+          <div><span class="font-semibold text-gray-900">House Wine</span><p class="text-sm text-gray-500 mt-0.5">Red or white by glass</p></div>
+          <span class="text-amber-700 font-semibold">$9</span>
+        </div>
+        <div class="flex justify-between items-start">
+          <div><span class="font-semibold text-gray-900">Espresso</span><p class="text-sm text-gray-500 mt-0.5">Double shot</p></div>
+          <span class="text-amber-700 font-semibold">$3</span>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <footer class="bg-gray-900 text-gray-400 py-12 px-4">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8 text-sm">
+      <div>
+        <h4 class="text-white font-bold text-lg mb-2" style="font-family: 'Playfair Display', serif;">Bella Vita</h4>
+        <p class="leading-relaxed">Authentic Italian dining since 2020. Every dish tells a story.</p>
+      </div>
+      <div>
+        <h4 class="text-white uppercase tracking-wider text-sm mb-3">Hours</h4>
+        <p>Mon–Thu: 11:00 – 22:00</p>
+        <p>Fri–Sat: 11:00 – 23:00</p>
+        <p>Sun: 12:00 – 21:00</p>
+      </div>
+      <div>
+        <h4 class="text-white uppercase tracking-wider text-sm mb-3">Contact</h4>
+        <p>123 Main Street, New York, NY</p>
+        <p>+1 (555) 123-4567</p>
+        <p>info@bellavita.com</p>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 mt-8 pt-8 text-center text-xs">
+      &copy; 2026 Bella Vita. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').onclick = () => document.getElementById('mobile-menu').classList.toggle('hidden');
+  </script>
+</body>
+</html>

@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella Vita - Reservation</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    * { font-family: 'Inter', sans-serif; }
+    h1, h2, h3 { font-family: 'Playfair Display', serif; }
+  </style>
+</head>
+<body class="bg-white text-gray-800">
+
+  <nav class="bg-white shadow-md fixed w-full z-50">
+    <div class="max-w-6xl mx-auto px-4 flex justify-between items-center h-16">
+      <a href="index.html" class="text-2xl font-bold tracking-wider text-amber-800" style="font-family: 'Playfair Display', serif;">Bella Vita</a>
+      <div class="hidden md:flex space-x-8 text-sm uppercase tracking-wider">
+        <a href="index.html" class="text-gray-600 hover:text-amber-700">Home</a>
+        <a href="menu.html" class="text-gray-600 hover:text-amber-700">Menu</a>
+        <a href="reservation.html" class="text-amber-700 border-b-2 border-amber-700">Reservation</a>
+        <a href="gallery.html" class="text-gray-600 hover:text-amber-700">Gallery</a>
+        <a href="about.html" class="text-gray-600 hover:text-amber-700">About</a>
+        <a href="contact.html" class="text-gray-600 hover:text-amber-700">Contact</a>
+      </div>
+      <button id="menu-btn" class="md:hidden text-2xl">☰</button>
+    </div>
+    <div id="mobile-menu" class="hidden md:hidden bg-white border-t text-sm uppercase tracking-wider">
+      <a href="index.html" class="block px-4 py-3 text-gray-600">Home</a>
+      <a href="menu.html" class="block px-4 py-3 text-gray-600">Menu</a>
+      <a href="reservation.html" class="block px-4 py-3 text-amber-700 font-medium">Reservation</a>
+      <a href="gallery.html" class="block px-4 py-3 text-gray-600">Gallery</a>
+      <a href="about.html" class="block px-4 py-3 text-gray-600">About</a>
+      <a href="contact.html" class="block px-4 py-3 text-gray-600">Contact</a>
+    </div>
+  </nav>
+
+  <section class="pt-24 pb-14 text-center px-4 bg-gradient-to-b from-amber-50 to-white">
+    <h1 class="text-5xl font-bold text-amber-900 pt-6">Reserve a Table</h1>
+    <div class="w-12 h-0.5 bg-amber-700 mx-auto mt-4 mb-4"></div>
+    <p class="text-gray-500 italic">Book your experience at Bella Vita</p>
+  </section>
+
+  <section class="max-w-xl mx-auto py-14 px-4">
+    <div class="bg-white rounded-2xl shadow-lg p-8 border border-gray-100">
+      <form id="res-form" class="space-y-5">
+        <div class="grid md:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Name</label>
+            <input type="text" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Email</label>
+            <input type="email" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+          </div>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Phone</label>
+          <input type="tel" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+        </div>
+        <div class="grid grid-cols-3 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Date</label>
+            <input type="date" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Time</label>
+            <input type="time" required class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Guests</label>
+            <select class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500">
+              <option>1</option><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6+</option>
+            </select>
+          </div>
+        </div>
+        <div>
+          <label class="block text-sm font-medium text-gray-700 mb-1">Special requests</label>
+          <textarea rows="3" class="w-full border border-gray-300 rounded-lg px-4 py-2.5 focus:outline-none focus:ring-2 focus:ring-amber-500 focus:border-amber-500"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-amber-700 hover:bg-amber-800 text-white py-3 rounded-lg font-medium uppercase tracking-wider text-sm transition">Confirm Reservation</button>
+      </form>
+      <div id="res-done" class="hidden text-center py-10">
+        <div class="w-16 h-16 bg-green-100 rounded-full flex items-center justify-center text-3xl mx-auto mb-4">✓</div>
+        <h3 class="text-xl font-bold mb-1">Request Sent!</h3>
+        <p class="text-gray-500 text-sm">We will confirm your booking shortly.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-gray-400 py-12 px-4">
+    <div class="max-w-5xl mx-auto grid md:grid-cols-3 gap-8 text-sm">
+      <div>
+        <h4 class="text-white font-bold text-lg mb-2" style="font-family: 'Playfair Display', serif;">Bella Vita</h4>
+        <p class="leading-relaxed">Authentic Italian dining since 2020. Every dish tells a story.</p>
+      </div>
+      <div>
+        <h4 class="text-white uppercase tracking-wider text-sm mb-3">Hours</h4>
+        <p>Mon–Thu: 11:00 – 22:00</p>
+        <p>Fri–Sat: 11:00 – 23:00</p>
+        <p>Sun: 12:00 – 21:00</p>
+      </div>
+      <div>
+        <h4 class="text-white uppercase tracking-wider text-sm mb-3">Contact</h4>
+        <p>123 Main Street, New York, NY</p>
+        <p>+1 (555) 123-4567</p>
+        <p>info@bellavita.com</p>
+      </div>
+    </div>
+    <div class="border-t border-gray-800 mt-8 pt-8 text-center text-xs">
+      &copy; 2026 Bella Vita. All rights reserved.
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('menu-btn').onclick = () => document.getElementById('mobile-menu').classList.toggle('hidden');
+    document.getElementById('res-form').onsubmit = function(e) {
+      e.preventDefault();
+      this.classList.add('hidden');
+      document.getElementById('res-done').classList.remove('hidden');
+    };
+  </script>
+</body>
+</html>
